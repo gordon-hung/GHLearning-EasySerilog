@@ -15,6 +15,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasySerilog.AppO
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasySerilog.AppGoogleChat", "src\GHLearning.EasySerilog.AppGoogleChat\GHLearning.EasySerilog.AppGoogleChat.csproj", "{F8DFE2A9-8645-40ED-91B0-DB366E416C87}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasySerilog.AppTests", "tests\GHLearning.EasySerilog.AppTests\GHLearning.EasySerilog.AppTests.csproj", "{491CB883-C370-4B3C-9CF5-0DB0D3D31D99}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -41,6 +45,10 @@ Global
 		{F8DFE2A9-8645-40ED-91B0-DB366E416C87}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F8DFE2A9-8645-40ED-91B0-DB366E416C87}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F8DFE2A9-8645-40ED-91B0-DB366E416C87}.Release|Any CPU.Build.0 = Release|Any CPU
+		{491CB883-C370-4B3C-9CF5-0DB0D3D31D99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{491CB883-C370-4B3C-9CF5-0DB0D3D31D99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{491CB883-C370-4B3C-9CF5-0DB0D3D31D99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{491CB883-C370-4B3C-9CF5-0DB0D3D31D99}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -51,6 +59,7 @@ Global
 		{0B224714-2E65-4980-840E-97C63458AA5A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{543712ED-7D12-4B66-807E-404FE48590C7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{F8DFE2A9-8645-40ED-91B0-DB366E416C87} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{491CB883-C370-4B3C-9CF5-0DB0D3D31D99} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {23C202CA-C8B7-4ED9-8D28-3A0708F735CE}

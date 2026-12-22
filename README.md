@@ -1,6 +1,6 @@
 # ghlearning-easyserilog
 
-[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easyserilog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easyserilog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easyserilog)
+[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easyserilog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easyserilog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easyserilog) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-easyserilog/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-easyserilog)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -43,8 +43,11 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download), plus Seq, a
 
 ```bash
 dotnet build
+dotnet test
 dotnet run --project src/GHLearning.EasySerilog.AppConsole
 ```
+
+The tests need none of these services: every sink is redirected to the console and Sentry is turned off.
 
 ## For AI agents
 

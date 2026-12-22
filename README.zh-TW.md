@@ -1,6 +1,6 @@
 # ghlearning-easyserilog
 
-[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easyserilog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easyserilog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easyserilog)
+[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easyserilog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easyserilog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easyserilog) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-easyserilog/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-easyserilog)
 
 [English](README.md) | **繁體中文**
 
@@ -43,8 +43,11 @@ GHLearning-EasySerilog 示範如何將 .NET 的結構化記錄函式庫 **Serilo
 
 ```bash
 dotnet build
+dotnet test
 dotnet run --project src/GHLearning.EasySerilog.AppConsole
 ```
+
+執行測試不需要上述服務：所有 sink 都改為輸出到主控台，並停用 Sentry。
 
 ## 給 AI agent
 
