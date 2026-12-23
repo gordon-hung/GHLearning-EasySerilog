@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-easyserilog**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-serilog-sample**.
 
 ## Read the README first
 
@@ -15,17 +15,17 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-easyserilog`
-- Solution: `GHLearning.EasySerilog.sln`
+- GitHub: `gordon-hung/ghlearning-serilog-sample`
+- Solution: `GHLearning.SerilogSample.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.EasySerilog.AppConsole/GHLearning.EasySerilog.AppConsole.csproj` (web)
-  - `src/GHLearning.EasySerilog.AppGoogleChat/GHLearning.EasySerilog.AppGoogleChat.csproj` (web)
-  - `src/GHLearning.EasySerilog.AppOpenTelemetry/GHLearning.EasySerilog.AppOpenTelemetry.csproj` (web)
-  - `src/GHLearning.EasySerilog.AppSeq/GHLearning.EasySerilog.AppSeq.csproj` (web)
-  - `src/GHLearning.EasySerilog.WebApi/GHLearning.EasySerilog.WebApi.csproj` (web)
-  - `tests/GHLearning.EasySerilog.AppTests/GHLearning.EasySerilog.AppTests.csproj` (tests)
+  - `src/GHLearning.SerilogSample.AppConsole/GHLearning.SerilogSample.AppConsole.csproj` (web)
+  - `src/GHLearning.SerilogSample.AppGoogleChat/GHLearning.SerilogSample.AppGoogleChat.csproj` (web)
+  - `src/GHLearning.SerilogSample.AppOpenTelemetry/GHLearning.SerilogSample.AppOpenTelemetry.csproj` (web)
+  - `src/GHLearning.SerilogSample.AppSeq/GHLearning.SerilogSample.AppSeq.csproj` (web)
+  - `src/GHLearning.SerilogSample.WebApi/GHLearning.SerilogSample.WebApi.csproj` (web)
+  - `tests/GHLearning.SerilogSample.AppTests/GHLearning.SerilogSample.AppTests.csproj` (tests)
 
 ## Build and test
 

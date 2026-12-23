@@ -1,22 +1,22 @@
-# ghlearning-easyserilog
+# ghlearning-serilog-sample
 
-[![GitHub Actions](https://github.com/gordon-hung/ghlearning-easyserilog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easyserilog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easyserilog) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-easyserilog/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-easyserilog)
+[![GitHub Actions](https://github.com/gordon-hung/ghlearning-serilog-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-serilog-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-serilog-sample) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-serilog-sample/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-serilog-sample)
 
 [English](README.md) | **繁體中文**
 
 ## 目的與範圍
 
-GHLearning-EasySerilog 示範如何將 .NET 的結構化記錄函式庫 **Serilog** 整合到各種輸出與監控系統。每個範例應用程式示範一種不同的整合方式。
+GHLearning.SerilogSample 示範如何將 .NET 的結構化記錄函式庫 **Serilog** 整合到各種輸出與監控系統。每個範例應用程式示範一種不同的整合方式。
 
 ## 範例應用程式
 
 | 專案 | Sink |
 |---|---|
-| `GHLearning.EasySerilog.AppConsole` | 主控台（compact JSON 格式） |
-| `GHLearning.EasySerilog.AppSeq` | Seq（`Serilog.Sinks.Seq`） |
-| `GHLearning.EasySerilog.AppOpenTelemetry` | OpenTelemetry／OTLP（`Serilog.Sinks.OpenTelemetry`） |
-| `GHLearning.EasySerilog.AppGoogleChat` | Google Chat 警示（`Serilog.Sinks.GoogleChat`） |
-| `GHLearning.EasySerilog.WebApi` | 整合上述所有 sink，並加上 trace identifier enrichment |
+| `GHLearning.SerilogSample.AppConsole` | 主控台（compact JSON 格式） |
+| `GHLearning.SerilogSample.AppSeq` | Seq（`Serilog.Sinks.Seq`） |
+| `GHLearning.SerilogSample.AppOpenTelemetry` | OpenTelemetry／OTLP（`Serilog.Sinks.OpenTelemetry`） |
+| `GHLearning.SerilogSample.AppGoogleChat` | Google Chat 警示（`Serilog.Sinks.GoogleChat`） |
+| `GHLearning.SerilogSample.WebApi` | 整合上述所有 sink，並加上 trace identifier enrichment |
 
 每個應用程式都會加上 Correlation ID（`Serilog.Enrichers.CorrelationId`、`CustomCorrelationIdProvider`、`HandleCorrelationActionFilter`）與例外詳細資訊（`Serilog.Exceptions`）。
 
@@ -44,7 +44,7 @@ GHLearning-EasySerilog 示範如何將 .NET 的結構化記錄函式庫 **Serilo
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.EasySerilog.AppConsole
+dotnet run --project src/GHLearning.SerilogSample.AppConsole
 ```
 
 執行測試不需要上述服務：所有 sink 都改為輸出到主控台，並停用 Sentry。

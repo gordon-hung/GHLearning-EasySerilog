@@ -1,6 +1,0 @@
-@GHLearning.EasySerilog.AppOpenTelemetry_HostAddress = http://localhost:5225
-
-GET {{GHLearning.EasySerilog.AppOpenTelemetry_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
